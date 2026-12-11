@@ -1,0 +1,11 @@
+CONTEST SUBMISSION CHECKLIST
+[ ] Open index.html and review all seven English sections at 1440px desktop width.
+[ ] Open arabic.html and review Arabic typography, RTL direction, header, hero and both core services.
+[ ] Open mobile-preview.html at 390px width and check menu, hero and both services.
+[ ] Check that all photos and logos load from the local assets folder.
+[ ] Confirm with the company which supplied institutional logos may be shown publicly.
+[ ] Rebuild the three requested presentation frames in Figma if editable design source is required for your own handoff.
+[ ] Export clean PNG/JPG previews from Figma for contest entry.
+[ ] Submit the brief design explanation.
+
+IMPORTANT: Contest brief says editable Figma files are required from the winner only. This ZIP is a complete working HTML/CSS visual prototype and asset package, not a .fig source file.
